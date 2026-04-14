@@ -11,7 +11,7 @@ import org.springframework.stereotype.Repository;
  * almacenando los cursos disponibles en la plataforma de aprendizaje.
  * Proporciona métodos para recuperar la lista completa de cursos.
  *
- * @author Rafael Navarrete
+ * @author Valeria Acevedo & Rafael Navarrete
  */
 
 @Repository

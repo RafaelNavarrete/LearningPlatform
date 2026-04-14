@@ -4,7 +4,6 @@ import java.util.ArrayList;
 import java.util.Comparator;
 import java.util.List;
 
-import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
 import com.duoc.LearningPlatform.model.Curso;
@@ -16,15 +15,19 @@ import com.duoc.LearningPlatform.repository.CursoRepository;
  * y de ordenarlos alfabéticamente por nombre para su correcta presentación.
  * Actúa como intermediario entre el repositorio y el controlador.
  *
- * @author Rafael Navarrete
+ * @author Valeria Acevedo & Rafael Navarrete
  */
 
 @Service
 public class CursoServices {
 
-    // Inyección del repositorio de cursos para acceder a los datos
-    @Autowired
-    private CursoRepository cursoRepository;
+    
+    private final CursoRepository cursoRepository;
+
+    // Inyección de dependencias a través del constructor
+    public CursoServices(CursoRepository cursoRepository) {
+        this.cursoRepository = cursoRepository;
+    }
 
     //Método para listar los cursos activos  
     public List<Curso> mostrarCursosActivos() {

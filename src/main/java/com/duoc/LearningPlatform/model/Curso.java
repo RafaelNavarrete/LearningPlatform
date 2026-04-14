@@ -7,7 +7,7 @@ package com.duoc.LearningPlatform.model;
  * Es utilizada por las demás capas de la arquitectura para transportar
  * la información de los cursos.
  *
- * @author Rafael Navarrete
+ * @author Valeria Acevedo & Rafael Navarrete
  */
 
 public class Curso {

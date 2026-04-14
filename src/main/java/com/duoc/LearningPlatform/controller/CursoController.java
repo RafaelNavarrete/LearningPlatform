@@ -17,7 +17,7 @@ import com.duoc.LearningPlatform.services.CursoServices;
  * de aprendizaje, utilizando el servicio de cursos para obtener y ordenar
  * la información antes de enviarla como respuesta al cliente.
  *
- * @author Rafael Navarrete
+ * @author Valeria Acevedo & Rafael Navarrete
  */
 
 @RestController
